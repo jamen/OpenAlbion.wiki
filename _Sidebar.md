@@ -24,6 +24,6 @@
 - [Graphics](Graphics)
 - [Home](Home)
 - [Levels](Levels)
-- [License](License)
+- [License](License.txt)
 - [Scripts](Scripts)
 - [Sound](Sound)
