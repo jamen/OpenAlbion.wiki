@@ -1,7 +1,23 @@
 ## Table of Contents
 
-1. World
-    1. [Wad Format](/Wad-Format)
-    1. [Lev Format](/Lev-Format)
-1. Graphics
-    1. [Big Format](/Big-Format)
+- Game
+    - [Bin Format](Bin-Format)
+    - [Save Format](Save-Format)
+- Graphics
+    - [Bba Format](Bba-Format)
+    - [Bbm Format](Bbm-Format)
+    - [Big Format](Big-Format)
+    - [Bncfg Format](Bncfg-Format)
+    - [Stb Format](Stb-Format)
+- Sound
+    - [Let Format](Let-Format)
+    - [Mut Format](Mut-Format)
+- World
+    - [Bwd Format](Bwd-Format)
+    - [Gtg Format](Gtg-Format)
+    - [Lev Format](Lev-Format)
+    - [Qst Format](Qst-Format)
+    - [Region Graph Format](Region-Graph-Format)
+    - [Tng Format](Tng-Format)
+    - [Wad Format](Wad-Format)
+    - [Wld Format](Wld-Format)
