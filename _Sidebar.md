@@ -1,23 +1,27 @@
 ## Table of Contents
 
-- Game
-    - [Bin Format](Bin-Format)
-    - [Save Format](Save-Format)
-- Graphics
+- Formats
     - [Bba Format](Bba-Format)
     - [Bbm Format](Bbm-Format)
     - [Big Format](Big-Format)
+    - [Bin Format](Bin-Format)
     - [Bncfg Format](Bncfg-Format)
-    - [Stb Format](Stb-Format)
-- Sound
-    - [Let Format](Let-Format)
-    - [Mut Format](Mut-Format)
-- World
     - [Bwd Format](Bwd-Format)
     - [Gtg Format](Gtg-Format)
+    - [Let Format](Let-Format)
     - [Lev Format](Lev-Format)
+    - [Mut Format](Mut-Format)
     - [Qst Format](Qst-Format)
-    - [Region Graph Format](Region-Graph-Format)
+    - [Region Graph Format](Region-Graph-format)
+    - [Save Format](Save-Format)
+    - [Stb Format](Stb-Format)
     - [Tng Format](Tng-Format)
     - [Wad Format](Wad-Format)
     - [Wld Format](Wld-Format)
+- Game
+    - [Configs](Configs)
+    - [Defs](Defs)
+    - [Graphics](Graphics)
+    - [Scripts](Scripts)
+    - [Sound](Sound)
+    - [World](World)
