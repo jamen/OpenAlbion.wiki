@@ -1,1 +1,1 @@
-Licensed with [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+This wiki's content is licensed with [CC BY-NC-SA 4.0](License.txt).
