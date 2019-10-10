@@ -1,6 +1,7 @@
 - [Configs](Configs)
 - [Defs](Defs)
 - [Executable](Executable)
+    - [Functions](Functions)
 - [Formats](Formats)
     - [Bba Format](Bba-Format)
     - [Bbm Format](Bbm-Format)
