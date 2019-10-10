@@ -1,4 +1,3 @@
-- [Configs](Configs)
 - [Defs](Defs)
 - [Executable](Executable)
     - [Functions](Functions)
