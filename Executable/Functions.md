@@ -1,5 +1,6 @@
 Copied and modified from [fabletlcmod.com's Executable Functions thread](http://fabletlcmod.com/forum/index.php?t=msg&th=4125&start=0&):
 
+> ```
 > sub_C05FD0 - zlib crc32 function
 > sub_CBFB7D - main scripts.bin script parser/engine (over 80kb of code in a SINGLE function...)
 > sub_CD52D0 - compiled script registering process( best place to add our own stuff into)
@@ -35,7 +36,9 @@ Copied and modified from [fabletlcmod.com's Executable Functions thread](http://
 > sub_CF0540
 > sub_CF0560 - S_GFA (Stats)
 > sub_CF0640 - S_GFA (Gameflow Assistant)
+> ```
 
+> ```
 > DemonDoor_Start         .text 00E6E2E0 0000008B R . . . . . .
 > DemonDoors              .text 00E75590 00000036 R . . . . . .
 > Fisticuffs_Complete     .text 00E82190 00000083 R . . . . . .
@@ -69,25 +72,39 @@ Copied and modified from [fabletlcmod.com's Executable Functions thread](http://
 > TH_Cutscene_Triggers    .text 00EDED10 00000583 R . . . . . . (Wandering heroes Script Functions)
 > TH_Main                 .text 00EDEC70 0000008B R . . . . . .
 > TH_Scenes               .text 00EE1DC0 00000077 R . . . . . .
+> ```
 
+> ```
 > Dev Console = 0x009ED190
+> ```
+>
 > This has been disabled in some way.
-> Update:
+>
 > As far as I can tell, the console is intact, all the routines for initializing it, and it's graphics, etc, exist. (It's all running too, it's just never enabled by the game.)
 >
+> ```
 > Unknown = 0x0099EBF0
+> ```
+>
 > This takes two visible parameters. It also requires an object reference pointer in the register ECX. (Likely a "this" pointer.)
-> Update:
+>
 > I believe this is used by the games "IntelligentPointers", basically, if an object exist, it finds it, otherwise it creates it, and makes a pointer to it, for reference tracking\access, etc,.
 >
-> Decrease Will
-> 0x0057B1F1 - (add [esi+58h], eax)
+> ```
+> Decrease Will: 0x0057B1F1 - (add [esi+58h], eax)
+> ```
+>
 > This could be used to remove magic cost, or, to create a multiplier to increase the cost.
 >
 > Increase\Decrease Gold (Shops, maybe more..)
+>
+> ```
 > 0x0057B338 - (mov [esi+3Ch], eax)
+> ```
 >
 > Static References:
+>
+> ```
 > GameDirectory = 0x013BCA10
 > HInstance = 0x013BD6EC
 > CThingManager = 0x013B8A1C
@@ -116,12 +133,14 @@ Copied and modified from [fabletlcmod.com's Executable Functions thread](http://
 > CTCAICreatureWillPowerIndicator = 0x013BA89C
 > CCameraModeDef = 0x013BA8D8
 > CSkeletalMorphResourceManager = 0x013BAB10
+> ```
 >
 > I haven't verified all of these, they could be static, or the values could be temporarily stored there. (I'll have to keep checking them, and make sure they always stay the same.)
 > I hit the damn static lottery. :)
 >
 > These are the layouts of class instances mapped in memory.
 >
+> ```
 > CThingManager:
 > Base = CThingManager (VFTable: 0x01245C44)
 > Base + 1Ch = CMainGameComponent
@@ -182,6 +201,7 @@ Copied and modified from [fabletlcmod.com's Executable Functions thread](http://
 >
 > CInventoryItemDef:
 > Base + 4h = Unknown
+> ```
 
 > What would be extremely helpful would be able to modify the cdefs loaded in memory so that we can try finding out some of the stuff we don't know about their properties.
 >
@@ -200,6 +220,7 @@ Copied and modified from [fabletlcmod.com's Executable Functions thread](http://
 >
 > the routine at Fable.exe+7030 is labeled CUserProfileManager::IsDebugProfile. Bytepatch information:
 >
+> ```
 > original text
 > xor al, al
 > retn
@@ -210,6 +231,7 @@ Copied and modified from [fabletlcmod.com's Executable Functions thread](http://
 > retn
 > new dump
 > b0 01 c3
+> ```
 >
 > This bytepatch fools the game into believing you are playing on a "debug profile". It has the currently noted effects:
 > 1. you may world save whenever you want
